@@ -2,11 +2,8 @@
 
 > Одностраничный сайт-визитка города Чебоксары с красивым дизайном, анимациями и адаптивной вёрсткой.
 
-![Превью сайта](https://i.ibb.co/6vZgYbK/cheb-preview.png)  
-*(добавьте актуальный скриншот сайта)*
-
 ## 🌐 Демо
-[Открыть сайт](https://ваш-username.github.io/cheboksary-card) — *замените на ссылку вашего GitHub Pages*
+[Открыть сайт](https://artemtop121212-debug.github.io/cheboksary/) — *замените на ссылку вашего GitHub Pages*
 
 ---
 
